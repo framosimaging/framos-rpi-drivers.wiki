@@ -19,7 +19,7 @@
     
 4. Flash Raspberry Pi OS to the boot media (SD card)
 	1. For "Raspberry Pi device", select one of the [Supported Raspberry Pi models](https://github.com/framosimaging/framos-rpi-drivers?tab=readme-ov-file#supported-raspberry-pi-models)
-	2. For "Operatin System", select "Use Custom" and locate downloaded Image
+	2. For "Operating System", select "Use Custom" and locate downloaded Image
 	3. For "Storage", select your boot meda (SD card) and click "Next"
     
 For more details, you can refer to [Raspberry Pi - install an operating system](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system)
