@@ -6,7 +6,7 @@ For more details, you can refer to [Raspberry Pi - Build the kernel](https://www
 > **Prerequisites:**
 > - :white_check_mark: Installed Ubuntu 22.04 OS on Host System.
 > - :white_check_mark: Boot media (SD card with at least 32GB of storage) for Raspberry Pi OS installation
-> - :white_check_mark: Clean installation of Raspberry Pi OS (64-bit) as described in [Install Raspberry Pi OS](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install%E2%80%90Raspberry%E2%80%90Pi%E2%80%90OS%E2%80%90(64%E2%80%90bit))
+> - :white_check_mark: Clean installation of Raspberry Pi OS (64-bit) as described in [Install Raspberry Pi OS](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install-Raspberry-Pi-OS-(64%E2%80%90bit))
 >
 > :warning: Raspberry Pi Imager ejects the boot media (SD card) from the Host machine after flashing. Make sure you physically unplug the boot media (SD card) from Host and plug it back in.
 After plugging in the boot media, Host should automatically mount boot media device as "rootfs" and "bootfs". 
