@@ -8,7 +8,7 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
 #
 
 1. Flash Raspberry Pi OS to the boot media (SD card)
-    - For detailed steps, read [Install Raspberry Pi OS (64-bit)](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install%E2%80%90Raspberry%E2%80%90Pi%E2%80%90OS%E2%80%90(64%E2%80%90bit))
+    - For detailed steps, read [Install Raspberry Pi OS (64-bit)](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install-Raspberry-Pi-OS-(64%E2%80%90bit))
     
 2. Insert the boot media (SD card) into the Raspberry Pi and power it on.
 
