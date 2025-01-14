@@ -5,19 +5,14 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
 > **Prerequisites:**
 > - :white_check_mark: Installed Ubuntu 22.04 OS on Host System.
 > - :white_check_mark: Boot media (SD card with at least 32GB of storage) for Raspberry Pi OS installation
+> - :white_check_mark: Clean installation of Raspberry Pi OS (64-bit) as described in [Install Raspberry Pi OS](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install-Raspberry-Pi-OS-(64%E2%80%90bit))
 #
 
-1. Flash Raspberry Pi OS to the boot media (SD card)
-    - For detailed steps, read [Install Raspberry Pi OS (64-bit)](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install-Raspberry-Pi-OS-(64%E2%80%90bit))
-    
-2. Insert the boot media (SD card) into the Raspberry Pi and power it on.
-
-#
 > [!NOTE]
-> From this point forward, all steps below are to be performed on the Raspberry Pi.
+> All steps below are to be performed on the Raspberry Pi.
 #
 
-3. Clone the source code of the Framos Raspberry Pi drivers to the Home directory on the Raspberry Pi:
+1. Clone the source code of the Framos Raspberry Pi drivers to the Home directory on the Raspberry Pi:
     ```		
     cd ~
     git clone https://github.com/framosimaging/framos-rpi-drivers
@@ -30,7 +25,7 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
             ```
     - "framos-rpi-drivers branch" for desired Raspberry Pi OS can be found at [Supported Raspberry Pi OS versions and Framos branch compatibility](https://github.com/framosimaging/framos-rpi-drivers?tab=readme-ov-file#supported-raspberry-pi-os-versions-and-framos-branch-compatibility)
     
-4. Compile kernel modules and device tree overlays
+2. Compile kernel modules and device tree overlays
     ```		
     cd ~/framos-rpi-drivers/build
     
@@ -39,7 +34,7 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
     build_all
     ```
     
-5. Install kernel modules and device tree overlays
+3. Install kernel modules and device tree overlays
     ```		
     install_all
     ```
