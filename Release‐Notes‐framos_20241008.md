@@ -82,10 +82,12 @@ Supported FPA on Raspberry Pi 5: **FPA-A/P22**
 
 
 ## Known limitations and issues
-- 2-lane mode not implemented in driver and device tree
+- 4-lane MIPI CSI-2 limited to 1.5Gbps/lane
+- ISP-FE is limited to 400 Mpix/s
 - libcamera does not support mixed Bayer pixel format modes
-    - For example, the full-pixel mode uses the RGGB Bayer pattern, while the subsampling mode uses the GBRG pattern. Switching between modes causes a libcamera error
-    - Affected sensors: IMX900 (COLOR)
-    - Workaround: For mode 0 & 1 on IMX900, start stream with --vflip option
+   - For example, the full-pixel mode uses the RGGB Bayer pattern, while the subsampling mode uses the GBRG pattern. Switching between modes causes a libcamera error
+   - Affected sensors: IMX900 (COLOR)
+   - Workaround: For mode 0 & 1 on IMX900, start stream with --vflip option
 
 ## Notes
+- 2-lane mode not implemented in driver and device tree
