@@ -54,7 +54,7 @@ For more details, you can refer to [Raspberry Pi - What is config.txt?](https://
 This issue occurs because the Raspberry Pi continues to supply 3.3V to the sensor module, even when it is powered off!** :warning:
 #
 
-- Boot Raspberry Pi, modify config.txt and add the camera configuration
+- Modify config.txt and add the camera configuration
     ```
     sudo nano /boot/firmware/config.txt
     ```
