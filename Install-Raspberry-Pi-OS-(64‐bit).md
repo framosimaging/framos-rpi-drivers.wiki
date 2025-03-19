@@ -1,13 +1,10 @@
 > [!IMPORTANT]  
 > **Prerequisites:**
->- :white_check_mark: Installed Ubuntu 22.04 OS on Host System.
 >- :white_check_mark: Boot media (SD card with at least 32GB of storage) for Raspberry Pi OS installation
 #
-1. Install latest version of Raspberry Pi Imager for Ubuntu
-	- [Download  for Ubuntu x86](https://www.raspberrypi.com/software/) [[Direct Download]](https://downloads.raspberrypi.org/imager/imager_latest_amd64.deb)
+1. Install latest version of Raspberry Pi Imager
+	- [Download Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 	- Install the Raspberry Pi Imager debian package
-		
-    **NOTE:** We recommend not using `sudo apt install rpi-imager`. It can take several weeks to update the apt package to reflect the latest version.
         
 2. Download Raspberry Pi OS Image that is currently supported by Framos drivers
     - Check [Supported Raspberry Pi OS versions and Framos branch compatibility](https://github.com/framosimaging/framos-rpi-drivers?tab=readme-ov-file#supported-raspberry-pi-os-versions-and-framos-branch-compatibility)
