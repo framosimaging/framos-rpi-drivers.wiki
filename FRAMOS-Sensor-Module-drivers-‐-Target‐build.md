@@ -3,7 +3,6 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
 #
 > [!IMPORTANT]  
 > **Prerequisites:**
-> - :white_check_mark: Installed Ubuntu 22.04 OS on Host System.
 > - :white_check_mark: Boot media (SD card with at least 32GB of storage) for Raspberry Pi OS installation
 > - :white_check_mark: Clean installation of Raspberry Pi OS (64-bit) as described in [Install Raspberry Pi OS](https://github.com/framosimaging/framos-rpi-drivers/wiki/Install-Raspberry-Pi-OS-(64%E2%80%90bit))
 #
