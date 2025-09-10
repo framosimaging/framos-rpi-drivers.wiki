@@ -22,5 +22,11 @@
 5. In a popup, Imager will ask you to apply OS customisation
 	1. In OS customization under "GENERAL" tab set desired username and password
 	2. Under "SERVICES" tab enable SSH if necessary
+
+> [!WARNING]  
+> - **First Boot:** When the Raspberry Pi [configuration wizard](https://www.raspberrypi.com/documentation/computers/getting-started.html#configuration-on-first-boot) appears, **skip the option to update the operating system and software.**
+> - **After Boot:** **Do not** run sudo apt upgrade or sudo apt full-upgrade, as these commands will update the kernel, libcamera and other dependencies.
+
+
     
 For more details, you can refer to [Raspberry Pi - install an operating system](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system)
