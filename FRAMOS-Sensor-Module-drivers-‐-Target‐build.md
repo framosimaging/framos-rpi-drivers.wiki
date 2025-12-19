@@ -18,9 +18,9 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
     cd ~/framos-rpi-drivers
     ```
     - Checkout to correct "framos-rpi-drivers branch" for desired Raspberry Pi OS.
-        - **Example:** For Raspberry Pi OS (64-bit) 2024-11-19 checkout to framos-rpi-drivers branch framos_20241008
+        - **Example:** For Raspberry Pi OS (64-bit) 2025-11-24 checkout to framos-rpi-drivers branch framos_20250916
             ```
-            git checkout framos_20241008
+            git checkout framos_20250916
             ```
     - "framos-rpi-drivers branch" for desired Raspberry Pi OS can be found at [Supported Raspberry Pi OS versions and Framos branch compatibility](https://github.com/framosimaging/framos-rpi-drivers?tab=readme-ov-file#supported-raspberry-pi-os-versions-and-framos-branch-compatibility)
     
