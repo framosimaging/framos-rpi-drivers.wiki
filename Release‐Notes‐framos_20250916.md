@@ -14,6 +14,7 @@ Supported FPA on Raspberry Pi 5: **FPA-A/P22**
 |Supported Features           |IMX662|IMX676|IMX678|IMX900|
 |-----------------------------|------|------|------|------|
 |Gain(Analog/Digital)         |+     |+     |+     |+     |
+|Conversion gain              |+     |+     |+     |+     |
 |Frame Rate                   |+     |+     |+     |+     |
 |Exposure                     |+     |+     |+     |+     |
 |Black Level                  |+     |+     |+     |+     |
