@@ -26,6 +26,7 @@ Supported FPA on Raspberry Pi 5: **FPA-A/P22**
 |*Fast Trigger Mode           |/     |/     |/     |+     |
 |*Sequential Trigger Mode     |/     |/     |/     |+     |
 |HDR                          |-     |-     |-     |-     |
+|Conversion gain              |+     |+     |+     |+     |
 
 
 **+** supported on sensor and implemented in driver
