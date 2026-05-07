@@ -70,19 +70,26 @@ This issue occurs because the Raspberry Pi continues to supply 3.3V to the senso
          ```
         dtoverlay=fr_imx678,cam0
         ```
-        - **Example:** Sony IMX678 on CAM/DISP 1 connector
+        - **Example:** Sony IMX678 on CAM/DISP 1 connector on RPI5 Board
          ```
         dtoverlay=fr_imx678,cam1
+        ```
+        - **Example:** Sony IMX678 on CAM/DISP 1 connector on RPI5 Compute module
+         ```
+        dtoverlay=fr_imx678,cam1-compute
         ```
         - **Multiple cameras example:** Sony IMX678 on CAM/DISP 0 connector and IMX900 on CAM/DISP 1 connector
          ```
         dtoverlay=fr_imx678,cam0
         dtoverlay=fr_imx900,cam1
         ```
-         - **GMSL technology example:** Sony IMX678 on CAM/DISP 0 connector
+         - **GMSL technology example:** Sony IMX678 on CAM/DISP 0 connector (RPI 5 Board and Compute Module)
          ```
         dtoverlay=fr_imx678,cam0-gmsl
         ```
+	- **GMSL technology example:** Sony IMX678 on CAM/DISP 1 connector RPI 5 Compute Module
+         ```
+        dtoverlay=fr_imx678,cam1-compute-gmsl
          - **Multiple cameras GMSL technology example:** Sony IMX678 on CAM/DISP 0 connector and IMX900 on CAM/DISP 1 connector
          ```
         dtoverlay=fr_imx678,cam0-gmsl
