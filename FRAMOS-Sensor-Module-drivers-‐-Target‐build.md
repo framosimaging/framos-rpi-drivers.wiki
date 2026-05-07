@@ -42,9 +42,13 @@ Target build refers to the process of compiling Linux kernel Image, kernel modul
 
 The config. txt file is used to configure boot and hardware configuration on Raspberry Pi.
 
-Instead of the BIOS found on a conventional PC, Raspberry Pi devices use a configuration file called config.txt. The GPU reads config.txt before the ARM CPU and Linux initialise. Raspberry Pi OS looks for this file in the boot partition, located at /boot/firmware/.
+Instead of the BIOS found on a conventional PC, Raspberry Pi devices use a configuration file called config.txt. The GPU reads config.txt before the ARM CPU and Linux initialize. Raspberry Pi OS looks for this file in the boot partition, located at /boot/firmware/.
 
 For more details, you can refer to [Raspberry Pi - What is config.txt?](https://www.raspberrypi.com/documentation/computers/config_txt.html#what-is-config-txt)
+
+For camera1 configuration on Compute Module fit two jumpers on J6 per the board’s written instructions as described [in RPi documentation.](https://www.raspberrypi.com/documentation/computers/compute-module.html#attach-a-camera-module)
+
+
 
 #
 > [!WARNING]

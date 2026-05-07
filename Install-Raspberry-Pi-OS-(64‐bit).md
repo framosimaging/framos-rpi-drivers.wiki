@@ -13,11 +13,13 @@
 3. Flashing
 
 	3.1 (RPI 5 Board) Insert the Boot media (SD card) into the Host machine and format the Boot media (SD card)
+
 		1. Open Raspberry Pi Imager
 		2. For "Operating System", select "Erase"
 		3. For "Storage", select boot media (SD card) and click "Next"
 
 	3.2 (RPI 5 Compute Module) To flash a compute module you can follow [Detailed Instructions on RPi Documentation](https://www.raspberrypi.com/documentation/computers/compute-module.html#flash-compute-module-emmc). Here is a quick summary
+	
 		1. Insert SSD disk to M2 slot
 		2. Connect Compute module to IO board
 		3. Connect jumper on J2 (*nrpi_BOOT*) on the IO board
