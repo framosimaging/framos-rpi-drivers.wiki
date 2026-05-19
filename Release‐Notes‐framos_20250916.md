@@ -81,10 +81,10 @@ Supported FPA on Raspberry Pi 5: **FPA-A/P22**
 | 4    | 2064x154   | SUBSAMPLING 1/10             | 587.03          | 518.46          | 452.50          |
 | 5    | 1024x720   | BINNING + CROP (MONOCHROME)  | 321.60          | 349.34          | 264.61          |
 
-
-
 ## Known limitations and issues
-- Connecting only one camera is currently supported due to power issues.
+
+- When two cameras are connected some booting problems may occur, this is often related to monitor
+back powering the board via HDMI cable. In that case as a workaround you may connect the monitor after boot.
 - 4-lane MIPI CSI-2 limited to 1.5Gbps/lane
 - ISP-FE is limited to 400 Mpix/s
 - libcamera does not support mixed Bayer pixel format modes
